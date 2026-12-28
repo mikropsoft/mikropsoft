@@ -33,7 +33,7 @@
 <div align="center">
   <br>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,bash,js,html,css,threejs,git,github,vscode,linux,debian,raspberrypi&theme=light&perline=6">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cbash%2Cjs%2Chtml%2Ccss%2Cthreejs%2Cgit%2Cgithub%2Cvscode%2Clinux%2Cdebian%2Craspberrypi&theme=light&perline=6">
     <img src="https://skillicons.dev/icons?i=python,bash,js,html,css,threejs,git,github,vscode,linux,debian,raspberrypi&theme=dark&perline=6" alt="Python, Bash, JavaScript, HTML, CSS, Three.js, Git, GitHub, VS Code, Linux, Debian, Raspberry Pi">
   </picture>
   <br><br>
@@ -89,30 +89,20 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/mikropsoft/StevenBlock">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=mikropsoft&repo=StevenBlock&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=a78bfa&border_color=30363d&border_radius=12&description_lines_count=3">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mikropsoft&repo=StevenBlock&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=8250df&border_color=d0d7de&border_radius=12&description_lines_count=3" alt="StevenBlock on GitHub">
-        </picture>
-      </a>
+    <td align="center" valign="middle" width="50%">
+      <a href="https://github.com/mikropsoft/StevenBlock"><img src="https://raw.githubusercontent.com/mikropsoft/StevenBlock/HEAD/assets/cover.png" width="100%" alt="StevenBlock: system-wide ad blocking for rooted Android"></a>
     </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/mikropsoft/BackroomsEndlessNightmare">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=mikropsoft&repo=BackroomsEndlessNightmare&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=a78bfa&border_color=30363d&border_radius=12&description_lines_count=3">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mikropsoft&repo=BackroomsEndlessNightmare&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=8250df&border_color=d0d7de&border_radius=12&description_lines_count=3" alt="BackroomsEndlessNightmare on GitHub">
-        </picture>
-      </a>
+    <td align="center" valign="middle" width="50%">
+      <a href="https://github.com/mikropsoft/Vaelo"><img src="https://raw.githubusercontent.com/mikropsoft/Vaelo/HEAD/assets/branding/vaelo-cover.png" width="100%" alt="Vaelo: your day, in the right light"></a>
     </td>
   </tr>
   <tr>
-    <td align="left" valign="top">🧱 <b>StevenBlock</b> — an ultra-lightweight, zero-bloat systemless ad-blocking module for rooted Android devices (<i>Magisk, KernelSU, KernelSU Next, SukiSU, APatch</i>). It blocks ads, trackers and telemetry system-wide at the DNS level through an optimised <code>/system/etc/hosts</code> file — no battery-draining background apps.<br><br>A built-in WebUI on your device lets you switch between 7 curated blocklists (<i>StevenBlack, hBlock, HaGeZi</i>), add your own allow and block rules, and update with a single tap.<br><br>⚙️ <b>Tech Stack:</b> Shell, HTML/CSS/JS (WebUI), Android root (Magisk, KSU, APatch).</td>
-    <td align="left" valign="top">🎮 <b>BACKROOMS: ENDLESS NIGHTMARE</b> — a first-person 3D horror game that runs entirely in the browser, on computers, phones and tablets. Six endless, procedurally generated chapters, nine creatures, flooded floors, four endings and a VHS found-footage look.<br><br>Every texture, model, voice and sound is generated in the browser when the game starts — nothing to install, nothing to download. Developed with AI.<br><br>⚙️ <b>Tech Stack:</b> JavaScript, Three.js (WebGL 2), Web Audio API, Web Workers.</td>
+    <td align="left" valign="top">🧱 <b>StevenBlock</b> — an ultra-lightweight, zero-bloat systemless ad-blocking module for rooted Android devices (<i>Magisk, KernelSU, KernelSU Next, SukiSU, APatch</i>). It blocks ads, trackers and malware system-wide through one optimised <code>/system/etc/hosts</code> file — no VPN and no battery-draining background apps.<br><br>A built-in WebUI on your device lets you pick one of 7 curated blocklists (<i>StevenBlack, hBlock, HaGeZi</i>), stack 14 optional add-ons on top, write your own allow and block rules, and see which app tries to reach what. Most changes work right away, without a reboot.<br><br>⚙️ <b>Tech Stack:</b> Shell, HTML/CSS/JS (WebUI), Android root (Magisk, KSU, APatch).</td>
+    <td align="left" valign="top">🌅 <b>Vaelo</b> — tasks, habits, goals, notes, money and focus in one calm Android app. Finish a task and your goal moves, your week gets a better score and your timeline remembers the moment.<br><br>It works completely offline and speaks 30 languages. There is no account, no server and no tracking, and the app does not even ask for the internet permission. Your data stays in an encrypted database on your phone, and the code is open source.<br><br>⚙️ <b>Tech Stack:</b> Dart, Flutter, Kotlin, Riverpod, Drift on encrypted SQLite.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/mikropsoft/StevenBlock/releases/latest"><img src="https://img.shields.io/github/v/release/mikropsoft/StevenBlock?style=for-the-badge&label=Download&logo=android&logoColor=3DDC84&color=333333" alt="Download the latest StevenBlock release"></a></td>
-    <td align="center"><a href="https://backroomsendless.netlify.app"><img src="https://img.shields.io/badge/Play_in_your_browser-8e1c14?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play BACKROOMS: ENDLESS NIGHTMARE in your browser"></a></td>
+    <td align="center"><a href="https://github.com/mikropsoft/StevenBlock/releases/latest"><img src="https://img.shields.io/github/v/release/mikropsoft/StevenBlock?style=for-the-badge&label=Download&logo=android&logoColor=3DDC84&color=333333" alt="Download the latest StevenBlock release"></a> <a href="https://stevenblock.netlify.app"><img src="https://img.shields.io/badge/Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the StevenBlock website"></a></td>
+    <td align="center"><a href="https://github.com/mikropsoft/Vaelo/releases/latest"><img src="https://img.shields.io/github/v/release/mikropsoft/Vaelo?style=for-the-badge&label=Download&logo=android&logoColor=3DDC84&color=333333" alt="Download the latest Vaelo release"></a> <a href="https://vaeloapp.netlify.app"><img src="https://img.shields.io/badge/Website-c2502e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the Vaelo website"></a></td>
   </tr>
 </table>
 </div>
